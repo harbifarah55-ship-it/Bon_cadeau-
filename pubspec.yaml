@@ -1,5 +1,5 @@
-name: bon_cadeau
-description: Application Bon Cadeau avec impression thermique
+name: Bon_cadeau
+description: Application impression Bon Cadeau
 publish_to: 'none'
 version: 1.0.0+1
 
@@ -24,3 +24,5 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
+  assets:
+    - assets/LogoStudioDesParfum-10cm-2-1.png
